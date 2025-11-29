@@ -37,13 +37,18 @@ self.posts = []
 
 
 **# Feed Generation Algorithm**
-Algorithm:
-for each users followed by current users: 
-    retrieve their posts
-sort combined posts by timestamp descending
-return top results
 
-Complexity:
+**Algorithm:**
+
+`for each users followed by current users: 
+
+   retrieve their posts
+
+sort combined posts by timestamp descending
+
+return top results`
+
+**Complexity:**
 
 * Post collection: O(f) where f = number of followed users
 
