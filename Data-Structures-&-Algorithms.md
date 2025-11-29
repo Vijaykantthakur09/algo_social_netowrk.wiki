@@ -13,7 +13,7 @@ self.users = {}
 * Delete user → O(1)
 
 
-# **Following Lists (Sets)**
+**# Following Lists (Sets)**
 Each user uses a set to manage followers:
 self.following = set()
 
